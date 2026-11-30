@@ -1,259 +1,235 @@
 
-Test Plan
+План тестирования
+Вступление
 
-1. Introduction
+1.1 Цель
 
-1.1 Purpose
+Цель данного плана тестирования — определить подход к тестированию, цели, объем работ, ресурсы и мероприятия в рамках этого образовательного проекта по обеспечению качества. 
 
-The purpose of this Test Plan is to define the testing approach, objectives, scope, resources, and activities for this educational QA project.
+ В документе описано, как будут организованы и проведены практические занятия по тестированию. 
 
-The document describes how testing activities will be organized and performed during practical exercises.
+ 1.2 Описание проекта
 
-1.2 Project Description
+ Этот проект представляет собой образовательный курс по обеспечению качества, направленный на развитие практических навыков тестирования программного обеспечения. 
 
-This project is an educational QA portfolio focused on developing practical software testing skills.
+ Тестирование включает в себя проверку веб-приложений, API, изучение методов разработки тестов, практику работы с SQL и базовую автоматизацию тестирования. 
 
-Testing activities include web application testing, API testing, test design techniques, SQL practice, and basic test automation.
+ 1.3 Цели тестирования
 
-1.3 Test Objectives
+ Основные цели:
 
-The main objectives are:
+ Отработка различных видов и уровней тестирования программного обеспечения. 
+ Создание тест-кейсов, чек-листов и отчетов об ошибках. 
+ Выявление и документирование дефектов. 
+ Получение практического опыта работы с инструментами тестирования. 
+ Развитие аналитических и технических навыков. 
+ Объем тестирования
+ 2.1 В рамках проекта
 
-- Practice different types and levels of software testing.
-- Create test cases, checklists, and bug reports.
-- Identify and document defects.
-- Gain practical experience with testing tools.
-- Develop analytical and technical skills.
-2. Test Scope
+ В рамках этого образовательного проекта предусмотрены следующие мероприятия:
 
-2.1 In Scope
+ Функциональное тестирование веб-приложений. 
+ Тестирование пользовательского интерфейса и проверка элементов пользовательского интерфейса. 
+ Позитивное и негативное тестирование. 
+ Исследовательское тестирование. 
+ Регрессионное тестирование ранее проверенных функций. 
+ Тестирование API с использованием Postman.
 
-The following activities are included in this educational project:
+Методы разработки тестов, включая разбиение на эквивалентные разделы и анализ граничных значений.
+Базовые SQL-запросы и проверка базы данных.
+Базовая автоматизация тестирования пользовательского интерфейса с использованием JavaScript и Playwriter.
+Создание и поддержка тестовой документации.
+2.2 Вне рамок
 
-- Functional testing of web applications.
-- UI testing and checking user interface elements.
-- Positive and negative testing.
-- Exploratory testing.
-- Regression testing of previously checked functionality.
-- API testing using Postman.
-- Test design techniques, including equivalence partitioning and boundary value analysis.
-- Basic SQL queries and database validation exercises.
-- Basic UI test automation using JavaScript and Playwright.
-- Creating and maintaining test documentation.
+Следующие действия не включены в текущий объем проекта:
 
- 2.2 Out of Scope
+Тестирование производственных систем без разрешения.
+Тестирование реальных платежных транзакций.
+Нагрузочное и стресс-тестирование.
+Тестирование на проникновение и расширенное тестирование безопасности.
+Тестирование внутреннего кода приложения без доступа к исходному коду.
+Тестирование функциональности, недоступной в выбранных практических средах.
+Стратегия тестирования
+3.1 Подход к тестированию
 
-The following activities are not included in the current project scope:
+Будет использоваться комбинация ручного и автоматизированного подходов к тестированию.
 
-- Testing production systems without permission.
-- Testing real payment transactions.
-- Load and stress testing.
-- Penetration testing and advanced security testing.
-- Testing internal application code without access to the source code.
-- Testing functionality that is unavailable in the selected practice environments.
+На начальных этапах проекта основным подходом будет ручное тестирование. Автоматизация будет внедряться постепенно, по мере развития практических навыков в JavaScript и драматургии.
 
-3. Test Strategy
+3.2 Типы тестирования
 
-3.1 Testing Approach
+Будут практиковаться следующие типы тестирования и методы:
 
-A combination of manual and automated testing approaches will be used.
+Функциональное тестирование — проверка того, что функциональность приложения работает в соответствии с ожидаемым поведением.
+Тестирование пользовательского интерфейса — проверка элементов интерфейса, макета и взаимодействия с пользователем.
+Дымовое тестирование — проверка базовых функций приложения.
+Регрессионное тестирование — проверка того, что изменения не повлияли на существующие функции.
+Исследовательское тестирование — изучение приложения с целью выявления непредвиденного поведения.
+Позитивное тестирование — проверка приложения с использованием корректных входных данных.
+Негативное тестирование — проверка того, как приложение обрабатывает некорректные входные данные.
+Тестирование API — проверка запросов к API, ответов, кодов состояния и данных.
+Базовое автоматизированное тестирование — написание и выполнение автоматизированных UI-тестов.
+3.3 Методы разработки тестов
 
-Manual testing will be the primary approach during the initial stages of the project. Automation will be introduced gradually as practical skills in JavaScript and Playwright develop.
+Будут применяться следующие методы разработки тестов:
 
-3.2 Types of Testing
+Разбиение на классы эквивалентности.
+Анализ граничных значений.
+Тестирование на основе таблиц решений.
+Тестирование переходов между состояниями.
+Тестирование на основе чек-листов.
+Тестирование сценариев использования.
 
-The following testing types and techniques will be practiced:
+3.4 Управление дефектами
+
+Выявленные дефекты будут документироваться в отчетах об ошибках.
 
-- **Functional Testing** — verifying that application functionality works according to expected behavior.
-- **UI Testing** — checking interface elements, layout, and user interactions.
-- **Smoke Testing** — checking the basic functionality of an application.
-- **Regression Testing** — verifying that existing functionality has not been affected by changes.
-- **Exploratory Testing** — exploring an application to identify unexpected behavior.
-- **Positive Testing** — checking the application with valid input data.
-- **Negative Testing** — checking how the application handles invalid input data.
-- **API Testing** — checking API requests, responses, status codes, and data.
-- **Basic Automated Testing** — writing and executing automated UI tests.
+Каждый отчет об ошибке должен содержать:
+
+Идентификатор ошибки
+Резюме
+Окружающая среда
+Предпосылки
+Шаги для воспроизведения
+Фактический результат
+ожидаемый результат
+Строгость
+Приоритет
+Вложения, если применимо
+Тестовая среда
 
- 3.3 Test Design Techniques
+4.1 Аппаратное и программное обеспечение
 
-The following test design techniques will be applied:
-
-- Equivalence Partitioning.
-- Boundary Value Analysis.
-- Decision Table Testing.
-- State Transition Testing.
-- Checklist-based testing.
-- Use Case Testing.
-
-3.4 Defect Management
-
-Identified defects will be documented in bug reports.
-
-Each bug report should contain:
-
-- Bug ID.
-- Summary.
-- Environment.
-- Preconditions.
-- Steps to Reproduce.
-- Actual Result.
-- Expected Result.
-- Severity.
-- Priority.
-- Attachments, if applicable.
-
-4. Test Environment
-
-4.1 Hardware and Software
-
-The testing environment may include:
-
-- Personal computer running macOS.
-- Web browsers: Google Chrome and Safari.
-- Visual Studio Code.
-- Terminal.
-- Git and GitHub.
-
-4.2 Testing Tools
-
-The following tools will be used during practical exercises:
-
-| Tool | Purpose |
-|---|---|
-| Chrome DevTools | Inspecting web pages and debugging UI behavior |
-| Postman | Sending and validating API requests |
-| SQL | Practicing database queries |
-| Git | Version control |
-| GitHub | Storing and managing project documentation |
-| Visual Studio Code | Editing files and working with code |
-| Playwright | UI test automation |
-| JavaScript | Writing automated tests |
-
-4.3 Test Environments
-
-The project will use publicly available educational testing environments, including:
-
-- The Internet — UI and functional testing.
-- AcademyBugs — bug hunting and defect reporting.
-- Restful Booker — API testing.
-- ParkCalc — test design exercises.
-- SQLBolt — SQL practice.
-
-## 5. Test Data
-
-### 5.1 Test Data Requirements
-
-Test data will be selected according to the functionality being tested.
-
-The following data categories may be used:
-
-- Valid input data.
-- Invalid input data.
-- Empty values.
-- Boundary values.
-- Special characters.
-- Different data formats.
-- Test user information.
-
-### 5.2 Test Data Management
-
-Test data will be created specifically for educational exercises.
-
-Only fictional or publicly provided test data will be used. Real personal or confidential information will not be included in the project documentation.
-
-## 6. Entry and Exit Criteria
-
-### 6.1 Entry Criteria
-
-Testing activities can begin when:
-
-- The selected application or testing environment is available.
-- The functionality to be tested is identified.
-- Basic requirements or expected behavior are understood.
-- Test data is prepared.
-- The necessary tools are available.
-- Test documentation is ready, where applicable.
-
-### 6.2 Exit Criteria
-
-A testing activity can be considered completed when:
-
-- Planned test cases or checklist items have been executed.
-- Actual results have been documented.
-- Identified defects have been recorded.
-- Test results have been summarized.
-- Known limitations and unresolved issues have been documented.
-
-The completion of an educational exercise does not necessarily mean that the tested application is completely defect-free.
-
-## 7. Risks and Limitations
-
-### 7.1 Risks
-
-The following risks may affect testing activities:
-
-- Public testing environments may become unavailable.
-- Application functionality may change without prior notice.
-- Requirements or expected results may be incomplete.
-- Some defects may be difficult to reproduce.
-- Limited access to application functionality may restrict testing.
-- Lack of commercial testing experience may affect the depth of analysis.
-
-### 7.2 Limitations
-
-This is an independent educational project.
-
-Testing activities are performed in publicly available practice environments and do not represent commercial testing experience.
-
-The project does not include access to private production systems, internal databases, or confidential application information.
-
-## 8. Test Deliverables
-
-The following artifacts are expected to be created during the project:
-
-- Test Plans.
-- Test Checklists.
-- Test Cases.
-- Bug Reports.
-- API Testing Collections and Results.
-- SQL Queries and Exercises.
-- Test Execution Results.
-- Screenshots and Supporting Evidence.
-- Test Summary Reports.
-- Basic Automated UI Tests.
-
-All documentation and practical results will be stored in the GitHub repository.
-
-## 9. Test Completion and Reporting
-
-### 9.1 Test Execution
-
-Testing activities will be performed according to the defined scope and selected testing approach.
-
-Test cases and checklist items will be executed manually or automatically, depending on the exercise.
-
-The results will be recorded as:
-
-- Passed.
-- Failed.
-- Blocked.
-- Not Run.
-
-### 9.2 Test Reporting
-
-After completing a testing activity, a summary report may include:
-
-- Scope of testing.
-- Testing activities performed.
-- Number of executed test cases.
-- Number of passed and failed tests.
-- Identified defects.
-- Known limitations.
-- Overall testing results.
-
-### 9.3 Project Status
-
-This Test Plan is a working document and may be updated as the educational project develops.
-
-New testing activities, tools, and documentation may be added as practical experience grows.
- 
+Тестовая среда может включать:
+
+Персональный компьютер с macOS.
+Веб-браузеры: Google Chrome и Safari.
+Visual Studio Code.
+Терминал.
+Git и GitHub.
+
+4.2 Инструменты для тестирования
+
+Во время практических занятий будут использоваться следующие инструменты:
+
+Инструмент: Назначение
+1.Chrome DevTools: Изучение веб-страниц и отладка поведения пользовательского интерфейса
+2.Postman: Отправка и проверка запросов к API
+3.SQL: Отработка запросов к базе данных
+4.Git: Управление версиями
+5.GitHub: Хранение документации по проекту и управление ею
+6.Visual Studio Code: Редактирование файлов и работа с кодом
+7.Playwright: Автоматизация тестирования пользовательского интерфейса
+8.JavaScript: Написание автоматизированных тестов
+
+4.3 Среды для тестирования
+
+В проекте будут использоваться общедоступные образовательные среды для тестирования, в том числе:
+
+Интернет — UI и функциональное тестирование.
+AcademyBugs — поиск ошибок и сообщение о дефектах.
+Restful Booker — тестирование API.
+ParkCalc — упражнения по разработке тестов.
+SQLBolt — практика работы с SQL.
+
+5. Тестовые данные
+5.1 Требования к тестовым данным
+Тестовые данные будут подбираться в соответствии с тестируемым функционалом.
+
+Могут использоваться следующие категории данных:
+
+Допустимые входные данные.
+Недопустимые входные данные.
+Пустые значения.
+Граничные значения.
+Специальные символы.
+Различные форматы данных.
+Тестовая информация о пользователе.
+
+5.2 Управление тестовыми данными
+Тестовые данные будут создаваться специально для учебных целей.
+
+Будут использоваться только вымышленные или общедоступные тестовые данные. Реальная личная или конфиденциальная информация не будет включаться в проектную документацию.
+
+6. Критерии начала и завершения
+6.1 Критерии начала
+Тестирование можно начинать, когда:
+
+- доступно выбранное приложение или тестовая среда.
+- определена тестируемая функциональность.
+- понят основной функционал или ожидаемое поведение.
+- подготовлены тестовые данные.
+- доступны необходимые инструменты.
+- готова тестовая документация, если таковая имеется.
+
+6.2 Критерии завершения
+Тестирование можно считать завершенным, когда:
+
+- выполнены запланированные тестовые сценарии или пункты контрольного списка.
+- задокументированы фактические результаты.
+- зафиксированы выявленные дефекты.
+- подведены итоги тестирования.
+- задокументированы известные ограничения и нерешенные проблемы.
+Завершение учебного тестирования не означает, что тестируемое приложение полностью избавлено от дефектов.
+
+7. Риски и ограничения
+7.1 Риски
+Следующие риски могут повлиять на процесс тестирования:
+
+Публичные тестовые среды могут стать недоступными.
+Функционал приложения может измениться без предварительного уведомления.
+Требования или ожидаемые результаты могут быть неполными.
+Некоторые дефекты может быть сложно воспроизвести.
+Ограниченный доступ к функционалу приложения может затруднить тестирование.
+Отсутствие опыта коммерческого тестирования может повлиять на глубину анализа.
+
+7.2 Ограничения
+Это независимый образовательный проект.
+
+Тестирование проводится в общедоступных средах и не является коммерческим тестированием.
+
+Проект не предусматривает доступ к частным производственным системам, внутренним базам данных или конфиденциальной информации о приложении.
+
+8. Результаты тестирования
+Ожидается, что в ходе проекта будут созданы следующие артефакты:
+
+- Планы тестирования.
+- Чек-листы тестирования.
+- Тестовые сценарии.
+- Отчеты об ошибках.
+- Коллекции и результаты тестирования API.
+- SQL-запросы и упражнения.
+- Результаты выполнения тестов.
+- Скриншоты и подтверждающие материалы.
+- Сводные отчеты о тестировании.
+- Базовые автоматизированные тесты пользовательского интерфейса. 
+ Вся документация и практические результаты будут храниться в репозитории GitHub. 
+
+ 9. Завершение тестирования и составление отчетов
+9.1 Выполнение тестов
+ Тестирование будет проводиться в соответствии с определенным объемом работ и выбранным подходом к тестированию. 
+
+ Тестовые сценарии и пункты контрольного списка будут выполняться вручную или автоматически, в зависимости от задачи. 
+
+ Результаты будут зафиксированы в виде:
+
+- Passed
+- Failed
+- Blocked
+- Not Run
+
+9.2 Отчетность по тестированию
+После завершения тестирования сводный отчет может включать в себя: 
+
+ - Объем тестирования. 
+ - Выполненные действия по тестированию. 
+ - Количество выполненных тестовых сценариев. 
+ - Количество пройденных и проваленных тестов. 
+ - Выявленные дефекты. 
+ - Известные ограничения. 
+ - Общие результаты тестирования. 
+
+ 9.3 Статус проекта
+ Данный план тестирования является рабочим документом и может обновляться по мере реализации образовательного проекта. 
+
+ По мере накопления практического опыта могут добавляться новые виды тестирования, инструменты и документация.
