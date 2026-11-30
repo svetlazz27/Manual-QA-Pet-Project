@@ -1,34 +1,37 @@
 
 Manual QA Pet Project
 
-Educational portfolio focused on practical software testing skills.
+Образовательное портфолио, ориентированное на практические навыки тестирования программного обеспечения.
 
-About
+О проекте
 
-This repository contains my QA learning materials, practical exercises, and testing documentation.
+В этом репозитории собраны мои учебные материалы по контролю качества, практические задания и документация по тестированию. 
 
-Project Sections
+Разделы проекта
 
-Folder: Description - Status 
+Папка: Описание — Статус
 
-`00_Project-Overview`: Project description and general documentation - In Progress
-`01_UI-Testing_The-Internet`: UI and functional testing - Planned
-`02_Bug-Hunting_AcademyBugs`: Bug hunting and bug reporting - Planned
-`03_API-Testing_Restful-Booker`: API testing with Postman - Planned
-`04_Test-Design_ParkCalc`: Test design techniques - Planned
-`05_SQL-Testing`: SQL queries and database validation - Planned
-`06_Git-GitHub`: Version control practice - Planned
-`07_UI-Automation_Playwright`: JavaScript and Playwright - Planned
+00_Project-Overview: Описание проекта и общая документация — В процессе 
+01_UI-Testing_The-Internet: UI и функциональное тестирование — Запланировано 
+02_Bug-Hunting_AcademyBugs: Поиск и сообщение об ошибках — Запланировано 03_API-Testing_Restful-Booker: Тестирование API с помощью Postman — Запланировано 
+04_Test-Design_ParkCalc: Методы разработки тестов — Запланировано 
+05_SQL-Testing: SQL-запросы и проверка базы данных — Запланировано 
+06_Git-GitHub: Практика управления версиями — Запланировано 
+07_UI-Automation_Playwright: JavaScript и Playwright — Запланировано
 
-Tools
+Инструменты:
 
-Git, GitHub, Postman, Chrome DevTools, SQL, VS Code, JavaScript, Playwright.
+- Git,
+- GitHub,
+- Postman,
+- Chrome DevTools, 
+- SQL, 
+- VS Code, 
+- JavaScript, 
+- Playwright.
 
-Project Status
+Статус проекта:
 
-In Progress — new sections, test documentation, and practical results are added as I progress.
+В процессе — по мере работы добавляются новые разделы, тестовая документация и практические результаты.
 
----
-
-*Educational project. This portfolio represents independent learning and does not constitute commercial work experience.*
-
+Образовательный проект. Это портфолио отражает процесс самостоятельного обучения и не является опытом коммерческой работы.
